@@ -1,16 +1,67 @@
-<h1 align="center">Hi 👋, I'm Martin Farres</h1>
-<h3 align="center">A hardworking Developer from Argentina studying Computer Science</h3>
+<h1 align="center">Hi 👋, I'm Martín Farres</h1>
+<h3 align="center">Software developer from Mendoza, Argentina, working across full stack, AI/ML and cloud infrastructure</h3>
 
-- 👯 I’m looking to collaborate on **any proyect that sparks my interest**
-
-- 📫 How to reach me **martin.farres@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/martin-farres/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/martin-farres/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/martin-farres/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:martin.farres@gmail.com"><img src="https://img.shields.io/badge/Email-0C3547?style=for-the-badge" alt="Email" /></a>
+  <a href="https://martinfarres.github.io"><img src="https://img.shields.io/badge/All_my_repos-6E6E6E?style=for-the-badge" alt="All my repos" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.haskell.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1c/Haskell-Logo.svg" alt="haskell" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+I'm in my final semester of Computer Science at Universidad Nacional de Cuyo. I build products end to end, from the data model to the server they run on.
 
+## 💼 Experience
 
+**Founder and Developer, Cada Encuentro** · Present<br/>
+A marketplace that connects patients with licensed psychologists in Argentina, now at MVP stage. I built the backend and the mobile app, and work on professional license verification, subscriptions, payments and clinical records.<br/>
+`Java` `Spring Boot` `PostgreSQL` `React Native` `Expo`
+
+**Freelance Software Developer, credit mutual in Mendoza** · Present<br/>
+Accounting and loan management system, from requirements and scope to development, deployment and server maintenance.
+
+**Software Developer, Necta** · Aug 2026 to Dec 2026<br/>
+Worked in a Scrum team on GEM (Gestión Educativa Mendoza), an education management platform.<br/>
+`PHP` `Scrum`
+
+**Student Researcher, CEIRS, Universidad Nacional de Cuyo** · Aug 2026 to Dec 2026<br/>
+Data analysis and software development for a carbon footprint reduction project, including deployment and server maintenance.
+
+**Data & AI Engineer, Rectorate of Universidad Nacional de Cuyo** · Until Aug 2026<br/>
+At the Secretariat of Digital Transformation, I built a Temporal Fusion Transformer (TFT) that predicts student dropout, from the ETL pipeline to model evaluation and calibration. It is also the subject of my undergraduate thesis.<br/>
+`Python` `Deep Learning` `ETL` `dlt`
+
+**Full Stack Developer, Facultad de Ciencias Exactas, UNCuyo**<br/>
+Part of an interdisciplinary team building a Kahoot-style learning platform that uses the ChatGPT API. I also handle its deployment and server maintenance.<br/>
+`Django` `React` `ChatGPT API`
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**LoadBalancerAutoScaler-DRL**](https://github.com/MartinFarres/LoadBalancerAutoScaler-DRL) | Built with a teammate: a PPO agent that handles load balancing and autoscaling for a Docker cluster, benchmarked against static-threshold and PID baselines in simulation and on real containers | Python, Stable-Baselines3, HAProxy, Docker |
+| [**K0sStreams**](https://github.com/paulisuden/K0sStreams) | Team project: a replicated log and work queue for Kubernetes. I worked on leader election, deployment, the chaos suite (0 confirmed messages lost in 25 runs) and benchmarks | C#/.NET, gRPC, Kubernetes |
+| [**RAG-CV-Chatbot**](https://github.com/MartinFarres/RAG-CV-Chatbot) | A chatbot that answers recruiters' questions about my profile, using only curated source documents | FastAPI, pgvector, React, Kubernetes |
+| [**ClusteredFractals**](https://github.com/MartinFarres/ClusteredFractals) | Team project: distributed fractal rendering with MPI jobs, a Redis queue and a custom autoscaler | C++, MPI, Redis, Kubernetes |
+| [**TinyS-Comp**](https://github.com/MartinFarres/TinyS-Comp) | A compiler front end with lexer, parser, symbol table and AST type checking | Java, Maven |
+
+## 🛠️ Languages and tools
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,ts,js,cs,php,bash" alt="Python, Java, TypeScript, JavaScript, C#, PHP, Bash" />
+
+**Backend and data**<br/>
+<img src="https://skillicons.dev/icons?i=spring,django,fastapi,express,nodejs,postgres,mysql,mongodb,redis" alt="Spring, Django, FastAPI, Express, Node.js, PostgreSQL, MySQL, MongoDB, Redis" />
+
+**Web and mobile**<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,flutter,figma" alt="React and React Native, Next.js, Vue, Tailwind CSS, Flutter, Figma" />
+
+**Infrastructure and ML**<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,aws,cloudflare,grafana,git,pytorch" alt="Docker, Kubernetes, Linux, AWS, Cloudflare, Grafana, Git, PyTorch" />
+
+## 🎯 Where I'm heading
+
+- Finish my degree and thesis
+- Take Cada Encuentro from MVP to public launch
+- Earn the KCNA and CKA Kubernetes certifications
+- Work with international teams and clients on AI, backend and platform projects
+
+💬 **Open to remote roles, freelance work and interesting collaborations.** I speak Spanish (native), English (C2) and basic French. Write to me at **martin.farres@gmail.com**.
